@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Alke Wallet</string>
+    <string name="titulo_app">Alke Wallet</string>
+    <string name="texto_crear_cuenta">Crear nueva cuenta</string>
+    <string name="texto_ya_tengo_cuenta">Ya tiene cuenta</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_login_entrar">Login</string>
+    <string name="olvido_pass">¿Olvidaste tu contraseña?</string>
+</resources>
