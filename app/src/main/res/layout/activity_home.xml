@@ -16,15 +16,17 @@
             android:id="@+id/img_profile"
             android:layout_width="50dp"
             android:layout_height="50dp"
-            android:src="@mipmap/ic_launcher_round" /> <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_toEndOf="@id/img_profile"
-        android:layout_marginStart="15dp"
-        android:text="Hola, Usuario!"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        android:layout_centerVertical="true"/>
+            android:src="@mipmap/ic_launcher_round" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/img_profile"
+            android:layout_marginStart="15dp"
+            android:text="Hola, Usuario!"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_centerVertical="true"/>
 
         <ImageView
             android:layout_width="30dp"
@@ -65,7 +67,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:weightSum="2">
+        android:weightSum="2"
+        android:layout_marginBottom="15dp">
 
         <Button
             android:id="@+id/btn_send"
@@ -87,12 +90,23 @@
             android:textColor="@color/white" />
     </LinearLayout>
 
+    <Button
+        android:id="@+id/btn_quick_deposit"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="RECIBIR BONO $100"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#2E7D32"
+        android:textColor="@color/white"
+        android:layout_marginBottom="20dp" />
+
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Transacciones recientes"
         android:textStyle="bold"
-        android:layout_marginTop="20dp"
+        android:layout_marginTop="10dp"
         android:layout_marginBottom="10dp" />
 
     <TextView
@@ -109,6 +123,5 @@
         android:padding="10dp"
         android:layout_marginTop="5dp"
         android:background="@color/white" />
-
 
 </LinearLayout>
